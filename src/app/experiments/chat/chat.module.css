@@ -1,0 +1,92 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+@media (max-width: 860px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tone {
+  --tone: #0ea5e9;
+}
+
+.toneLog {
+  --tone: #6366f1;
+}
+
+.card h2 {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+}
+
+.messages {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+}
+
+.message {
+  margin: 0 0 10px;
+}
+
+.bubble {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 14px 14px 14px 4px;
+  background: color-mix(in srgb, var(--tone) 12%, transparent);
+}
+
+.meta {
+  display: block;
+  color: var(--muted);
+  font-size: 0.75rem;
+  margin-bottom: 2px;
+}
+
+.form {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.input {
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--fg);
+  font-size: 0.95rem;
+}
+
+.err {
+  width: 100%;
+  margin: 4px 0 0;
+  color: #dc2626;
+  font-size: 0.85rem;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.empty {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.fail {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
