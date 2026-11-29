@@ -22,8 +22,6 @@ microCMS は、ブログやお知らせの管理で使われることが多い�
 | ランキング | ◎ | 並び替えの条件を2つにすると、同点も登録順になった | [notes/ranking.md](notes/ranking.md) |
 | 自分専用ToDo | ◎ | 追加・完了・削除は、基本的な API だけで作れた | [notes/todo.md](notes/todo.md) |
 
-![トップページの判定表](notes/img/top.png)
-
 ## 方法
 
 ### 検証ルール
