@@ -1,0 +1,25 @@
+{
+  "name": "microcms-limits-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "「microCMSで作れないもの」を探しに行って、限界を確かめるための検証プロジェクト",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "microcms-js-sdk": "3.6.0",
+    "next": "^15.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.8.0"
+  }
+}

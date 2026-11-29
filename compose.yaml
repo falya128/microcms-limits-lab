@@ -1,0 +1,28 @@
+# 開発用。ホストにNode.jsを入れずに、コンテナの中で npm と Next.js を動かす。
+#   起動：docker compose up
+#   コマンド実行：docker compose run --rm app npm run build
+services:
+  app:
+    image: node:22-bookworm-slim
+    working_dir: /app
+    command: sh -c "npm install && npm run dev -- --hostname 0.0.0.0"
+    ports:
+      # ホスト側のポートは PORT で変えられる（例：PORT=3001 docker compose up）
+      # 127.0.0.1 に限定し、同じネットワークのほかのパソコンからは開けないようにする（書き込みキーで動く Server Actions を外に出さない）
+      - "127.0.0.1:${PORT:-3000}:3000"
+    volumes:
+      - .:/app
+      # node_modules と .next はコンテナ側に置く（ホストとの共有は遅く、ネイティブモジュールもホストのOS向けとは合わない）
+      - node_modules:/app/node_modules
+      - next_cache:/app/.next
+    env_file:
+      - path: .env.local
+        required: false
+    environment:
+      # ホスト側でのファイル変更を検知させる（共有ボリュームではファイル変更の通知が届かないことがある）
+      WATCHPACK_POLLING: "true"
+      NEXT_TELEMETRY_DISABLED: "1"
+
+volumes:
+  node_modules:
+  next_cache:
