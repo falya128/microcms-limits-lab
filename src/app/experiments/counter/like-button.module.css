@@ -1,0 +1,54 @@
+.like {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 40px;
+  border: 2px solid #fda4af;
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--fg);
+  font-size: 1.25rem;
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgb(244 63 94 / 0.18);
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.like:hover {
+  transform: translateY(-2px);
+  border-color: #f43f5e;
+}
+
+.like:active {
+  transform: scale(0.97);
+}
+
+.like:disabled {
+  cursor: wait;
+}
+
+.heart {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.liked {
+  border-color: #f43f5e;
+  background: #f43f5e;
+  color: #fff;
+}
+
+.count {
+  min-width: 2ch;
+  padding-left: 14px;
+  border-left: 2px solid currentColor;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  font-size: 1.5rem;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 0.85rem;
+  text-align: center;
+}
